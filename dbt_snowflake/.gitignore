@@ -1,0 +1,23 @@
+# Credentials and secrets
+snowflake_keys/
+*.p8
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+profiles.yml
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# dbt generated files
+target/
+dbt_packages/
+logs/
+
+# IDE settings
+.vscode/
+.idea/
